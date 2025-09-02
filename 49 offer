@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nadara Bio - الكولاجين النباتي الطبيعي 100%، يعزز البشرة والصحة من الداخل." />
+  <title>Nadara Bio | الكولاجين النباتي</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Tajawal:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Style CSS -->
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Cairo', sans-serif;
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+      direction: rtl;
+    }
+
+    .rtl { direction: rtl; text-align: right; }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-fade-in {
+      animation: fadeIn 0.8s ease-out forwards;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .btn-primary { background: #e5005a; color: white; }
+    .btn-success { background: #4caf50; color: white; }
+    .btn-warning { background: #ff9800; color: white; }
+    .btn:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.15); }
+
+    /* Header Banner */
+    .header-banner {
+      background: #e5005a;
+      color: white;
+      padding: 10px 0;
+      text-align: center;
+      position: relative;
+    }
+
+    .header-banner .promo {
+      display: inline-block;
+      background: #4caf50;
+      color: white;
+      padding: 8px 20px;
+      border-radius: 20px;
+      font-weight: bold;
+      margin: 0 10px;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 40px 20px;
+      background: white;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero img {
+      width: 50%;
+      max-width: 500px;
+      height: auto;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    .hero-content {
+      flex: 1;
+      padding: 20px;
+      text-align: left;
+    }
+
+    .hero h1 {
+      font-family: 'Tajawal', sans-serif;
+      font-size: 3.5rem;
+      margin-bottom: 10px;
+      color: #000;
+    }
+
+    .hero h2 {
+      font-family: 'Tajawal', sans-serif;
+      font-size: 2.5rem;
+      color: #4caf50;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+    }
+
+    .hero ul {
+      list-style: none;
+      margin: 20px 0;
+    }
+
+    .hero ul li {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+      font-size: 1.1rem;
+    }
+
+    .hero ul li i {
+      margin-right: 10px;
+      color: #e5005a;
+    }
+
+    /* Media Logos */
+    .logos {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      padding: 30px 0;
+      background: #f5f5f5;
+      text-align: center;
+    }
+
+    .logos img {
+      height: 40px;
+      filter: grayscale(100%);
+    }
+
+    /* Science Section */
+    .science {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 40px 20px;
+      background: #fff;
+    }
+
+    .science-img {
+      flex: 1;
+      min-width: 300px;
+      position: relative;
+    }
+
+    .science-img img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .science-text {
+      flex: 1;
+      min-width: 300px;
+      padding: 20px;
+      background: #e5005a;
+      color: white;
+      border-radius: 10px;
+      margin-left: 20px;
+    }
+
+    .science-text h2 {
+      font-family: 'Tajawal', sans-serif;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .science-text p {
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    /* Comparison Table */
+    .comparison {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .comparison table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px auto;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .comparison th {
+      background: #4caf50;
+      color: white;
+      padding: 15px;
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    .comparison td {
+      padding: 15px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .comparison tr:nth-child(even) {
+      background: #f9f9f9;
+    }
+
+    .comparison .check { color: #4caf50; font-size: 1.5rem; }
+    .comparison .cross { color: #e5005a; font-size: 1.5rem; }
+
+    /* Usage Methods */
+    .usage {
+      background: #e5005a;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .usage-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      margin: 30px 0;
+    }
+
+    .usage-item {
+      text-align: center;
+      padding: 20px;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.1);
+    }
+
+    .usage-item i {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    /* Testimonials */
+    .testimonials {
+      padding: 40px 20px;
+      background: #f9f9f9;
+      text-align: center;
+    }
+
+    .testimonial-slider {
+      display: flex;
+      overflow-x: auto;
+      gap: 20px;
+      padding: 20px 0;
+      scroll-snap-type: x mandatory;
+    }
+
+    .testimonial-card {
+      flex: 0 0 300px;
+      background: #e5005a;
+      color: white;
+      border-radius: 10px;
+      padding: 20px;
+      scroll-snap-align: start;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .testimonial-card img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      margin: 0 auto 15px;
+      border: 3px solid white;
+    }
+
+    .testimonial-card p {
+      font-size: 0.9rem;
+      margin-bottom: 15px;
+    }
+
+    .testimonial-rating {
+      display: flex;
+      justify-content: center;
+      gap: 5px;
+    }
+
+    .testimonial-rating i {
+      color: #ffd700;
+    }
+
+    /* Dragons Den */
+    .dragons-den {
+      background: #000;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .dragons-den video {
+      width: 100%;
+      max-width: 600px;
+      border-radius: 10px;
+      margin: 20px auto;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .dragons-den p {
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #333;
+      color: white;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero img {
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 20px;
+      }
+      .hero-content {
+        padding: 20px;
+        text-align: center;
+      }
+      .science {
+        flex-direction: column;
+      }
+      .science-text {
+        margin-left: 0;
+        margin-top: 20px;
+      }
+      .comparison table {
+        font-size: 0.9rem;
+      }
+      .testimonial-slider {
+        flex-direction: column;
+      }
+    }
+
+    /* Lazy Load Images */
+    img.lazy {
+      opacity: 0;
+      transition: opacity 0.5s ease-in-out;
+    }
+    img.lazy.loaded {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body class="rtl">
+
+  <!-- Header Banner -->
+  <div class="header-banner">
+    <div class="promo">احصل على خصم 49% الآن</div>
+    <span>العرض لفترة محدودة فقط</span>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero animate-fade-in">
+    <img src="https://images.unsplash.com/photo-1541961520-169657190485?w=600&q=80" alt="امرأة تستخدم كولاجين نادارا" class="lazy" onload="this.classList.add('loaded')">
+    <div class="hero-content">
+      <h1>الكولاجين النباتي</h1>
+      <h2>Nadara Bio</h2>
+      <p>مثبت سريرياً، من طرف خبراء الصحة.. لزيادة إنتاج الكولاجين وحمض الهيالورونيك في الجسم</p>
+      <ul>
+        <li><i class="fas fa-smile"></i> تقليل الخطوط الدقيقة و التجاعيد في 30 يوماً*</li>
+        <li><i class="fas fa-sync-alt"></i> تحسين ترطيب البشرة وزيادة نضارتها</li>
+        <li><i class="fas fa-vial"></i> أكثر من 178% من الاحتياج اليومي لفيتامين C</li>
+      </ul>
+      <a href="#buy" class="btn btn-primary">احصل على خصم 49% الآن</a>
+    </div>
+  </section>
+
+  <!-- Media Logos -->
+  <div class="logos">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Forbes_logo.svg/200px-Forbes_logo.svg.png" alt="Forbes">
+    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/BBC_Dragons%27_Den_logo.svg/200px-BBC_Dragons%27_Den_logo.svg.png" alt="Dragons' Den">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Women%27s_Health_logo.svg/200px-Women%27s_Health_logo.svg.png" alt="Women's Health">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/The_Times_logo.svg/200px-The_Times_logo.svg.png" alt="The Times">
+  </div>
+
+  <!-- Science Section -->
+  <section class="science">
+    <div class="science-img">
+      <img src="https://images.unsplash.com/photo-1584518817881-b6387f63d276?w=600&q=80" alt="مرأة تحمل زجاجة Nadara Bio" class="lazy">
+    </div>
+    <div class="science-text">
+      <h2>علميًا، Nadara Bio هو منتوج</h2>
+      <p>100٪ نباتي وطبيعي : خال من الإضافات الصناعية.</p>
+      <p>و المواد المعدلة في المختبرات، و المبيدات الكيماوية الضارة.</p>
+      <p>يعزز إنتاج الكولاجين : يحسن إنتاج جسمك للكولاجين الخاص به.</p>
+      <p>لتحسين تجديد البشرة و مرونتها، و كذا تعزيز نمو الشعر.</p>
+      <p>يحتوي على Astrion : أثبتت الدراسات العلمية فعالية هذه المادة.</p>
+      <p>في تحسين مظهر الخطوط الدقيقة و التجاعيد و ترطيب البشرة.</p>
+      <p>142 ملغ. من فيتامين سي، لكل حصة : (178٪ من الاستهلاك اليومي المرجعي)</p>
+      <p>ما يشكل عاملاً حاسماً في تخليق الكولاجين.</p>
+      <a href="#buy" class="btn btn-success">احصل على خصم 49% الآن</a>
+    </div>
+  </section>
+
+  <!-- Comparison Table -->
+  <section class="comparison">
+    <h2>مقارنة مع منتجات أخرى Nadara Bio</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Garden of Life</th>
+          <th>VITAL PROTEINS</th>
+          <th>Nadara Bio</th>
+          <th>المميزات</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>كولاجين بقري و بحري</td>
+          <td>كولاجين مهدرج بقري</td>
+          <td>100% نباتي (البازلاء، القنب)</td>
+          <td style="background: #4caf50;">مصدر الكولاجين</td>
+        </tr>
+        <tr>
+          <td><i class="fas fa-check check"></i></td>
+          <td><i class="fas fa-check check"></i></td>
+          <td>جلابيسين، برولين، هيدروكسي برولين</td>
+          <td style="background: #4caf50;">الأحماض الأمينية</td>
+        </tr>
+        <tr>
+          <td>البيوتين، السيليكا</td>
+          <td><i class="fas fa-times cross"></i></td>
+          <td>الأوفيرا، سيليكا من الخيزران</td>
+          <td style="background: #4caf50;">مستخلصات نباتية</td>
+        </tr>
+        <tr>
+          <td>فيتامين سي، بيوتين، بروبيوتيك</td>
+          <td><i class="fas fa-times cross"></i></td>
+          <td>فيتامين سي، زنك، نحاس</td>
+          <td style="background: #4caf50;">الفيتامينات والمعادن</td>
+        </tr>
+        <tr>
+          <td><i class="fas fa-times cross"></i></td>
+          <td><i class="fas fa-times cross"></i></td>
+          <td>فانيليا، كاكاو (اختيارية)</td>
+          <td style="background: #4caf50;">النكهات الطبيعية</td>
+        </tr>
+        <tr>
+          <td><i class="fas fa-check check"></i></td>
+          <td><i class="fas fa-check check"></i></td>
+          <td>سهل الخلط في المشروبات</td>
+          <td style="background: #4caf50;">الاستخدام كمشروب</td>
+        </tr>
+        <tr>
+          <td><i class="fas fa-times cross"></i></td>
+          <td><i class="fas fa-times cross"></i></td>
+          <td>ماسك للجسم، للبشرة والشعر</td>
+          <td style="background: #4caf50;">الاستخدام الموضعي</td>
+        </tr>
+        <tr>
+          <td>12 غراما</td>
+          <td>20 غراما</td>
+          <td>7 غرامات</td>
+          <td style="background: #4caf50;">البروتين لكل حصة</td>
+        </tr>
+        <tr>
+          <td><i class="fas fa-times cross"></i></td>
+          <td><i class="fas fa-times cross"></i></td>
+          <td>أستريون®</td>
+          <td style="background: #4caf50;">مستخلصات نباتية (اضافية)</td>
+        </tr>
+        <tr>
+          <td>35 دولار لكل 280 جرام</td>
+          <td>43 دولار لكل 567 جرام</td>
+          <td>29 دولار لكل 300 جرام</td>
+          <td style="background: #4caf50;">السعر</td>
+        </tr>
+      </tbody>
+    </table>
+    <a href="#buy" class="btn btn-primary">احصل على خصم 49% الآن</a>
+  </section>
+
+  <!-- Usage Methods -->
+  <section class="usage">
+    <h2>طرق استخدام سهلة ومتنوعة</h2>
+    <div class="usage-grid">
+      <div class="usage-item">
+        <i class="fas fa-mug-hot"></i>
+        <h3>عصير سموثي</h3>
+        <p>استعماله كمكون للوصفة أو إضافة</p>
+      </div>
+      <div class="usage-item">
+        <i class="fas fa-cocktail"></i>
+        <h3>تحلية</h3>
+        <p>خالطه مع الياغورت أو القشدة</p>
+      </div>
+      <div class="usage-item">
+        <i class="fas fa-glass-cheers"></i>
+        <h3>عصير</h3>
+        <p>خالطه مع الماء أو العصير</p>
+      </div>
+      <div class="usage-item">
+        <i class="fas fa-tint"></i>
+        <h3>قناع للوجه</h3>
+        <p>مزجه مع الماء أو مع الزيوت النباتية (الصبار، الجوز...)</p>
+      </div>
+    </div>
+    <a href="#buy" class="btn btn-success">احصل على خصم 49% الآن</a>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <h2>لماذا يشعر أكثر من 45.000 عميل بالرضا مع Nadara Bio</h2>
+    <p>نحن في تظاهرة يوو نفتخر برضا عملائنا الذين تجاوز عددهم 45.000 عميل، إليكم بعض الشهادات الحية، التي تجعلهم يفضلون منتجنا على المنتجات الأخرى</p>
+    <div class="testimonial-slider">
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="مستخدمة 1">
+        <p>كنت متوقعة في البداية بشأن فعالية الكولاجين النباتي، لكن بعد تجربته، أنا سعيدة جداً بأنني أشعر بتحسن كبير في بشرتي. بشرتي أصبحت أكثر نضارة وإشراقاً وأنا أشعر أنني أبدو وكأنني أصغر سنًا.</p>
+        <div class="testimonial-rating">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="مستخدم 2">
+        <p>هذا الكولاجين النباتي مثالي! استخدمته يومياً في ناقص الغداء وألاحظ أن بشرتي أصبحت أكثر شباباً وحيوية. كما أن تغليفه كريمي لهجة بسيط، تراه مفيداً جداً ويتقبله الجهاز الهضمي بسهولة.</p>
+        <div class="testimonial-rating">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="مستخدمة 3">
+        <p>بدأت ألاحظ تغيرات في بشرتي وشعرتي بعد استخدام الكولاجين النباتي. كريمي للبشرة وانتعشت. شعرت بتحسن كبير في مرونة البشرة ونضارتها. صعب أن أجد منتجًا يفعل هذا التأثير!</p>
+        <div class="testimonial-rating">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+      </div>
+    </div>
+    <a href="#buy" class="btn btn-primary">احصل على خصم 49% الآن</a>
+  </section>
+
+  <!-- Dragons Den -->
+  <section class="dragons-den">
+    <h2>نجاح Nadara Bio عبر برنامج DRAGONS’ DEN</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Dragons' Den - Nadara Bio" frameborder="0" allowfullscreen></iframe>
+    <p>في سنة 2020، واجهت المؤسستين ندى وإكرام اختباراً أكبر عندما ظهرتا في برنامج "حرير التنين".</p>
+    <p>ترك عرضهما بصمة في التاريخ، حيث أحب جميع أعضاء لجنة التنين. BBC One على قناة فكرة العلامة التجارية والمنتجات وقيم الشركة. مما أدى إلى انطلاقه قوية لـ نضارة يوو، لتُصبح أسرع علامة تجارية لنباتات السوبر فود نمواً في المملكة المتحدة.</p>
+    <a href="#buy" class="btn btn-warning">احصل على خصم 49% الآن</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Nadara Bio. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Lazy load images
+    document.querySelectorAll('img.lazy').forEach(img => {
+      img.onload = () => img.classList.add('loaded');
+    });
+
+    // Smooth scroll for buttons
+    document.querySelectorAll('.btn').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = this.getAttribute('href');
+        if (target) {
+          document.querySelector(target).scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
